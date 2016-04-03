@@ -1,4 +1,3 @@
-Vision
 
 ### Background & Problem description
 
@@ -13,17 +12,16 @@ The closer the user is to the pace set, the louder /or faster the sound will pla
 This is an application that is going to be built for smartphones (IOS & Android).
 
 
-Användar­ och målgrupper
+### Target Group
 
-Alla åldrar, Motionerärer.
+All ages, People who exercise.
 
-Marknad
+### Market
 
+Runkeeper is the most successfull exerciseapplication for smartphones at the moment. 
+
+I've tried a few of the biggest application in that area and i can't find any feature that is the same as my main feature.
 Runkeeper verkar vara störst inom motioneringsapplikationer för smartphones.
-
-Men varken Runkeeper eller någon annan stor motionsapplikation har den featuren som jag
-
-ser som min applikations huvudfeature.
 
 Förarbete
 
