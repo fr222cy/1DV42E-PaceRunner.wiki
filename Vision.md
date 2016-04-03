@@ -49,11 +49,10 @@ _**Written 2016/04/03**_
 * Langauge: Swift
 * IDE: Xcode
 
-Utvecklingsprocess & Dokumentation
+### Development & Documentation
 
-Jag har inte utvecklat för IOS eller med Swift innan så jag räknar med att det kommer att ta
+I have not developed for IOS or any smartphone OS before so I can bet that will take up some time setteling in. 
 
-lite extra tid att komma in det.
 
 Jag hade tänkt att jobba enligt SCRUM med iterationer per vecka, varje vecka så görs all
 
