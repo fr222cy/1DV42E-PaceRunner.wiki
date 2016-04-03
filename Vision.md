@@ -7,26 +7,11 @@ So I came up with an idea to help me/other people with that.
 
 The user will be setting a minimum average pace before the exercise and if the user gets to close to that pace an annoying/stressfull soundloop will play to either get the user to run faster or letting the user know that he is close to his minimum average pace. 
 
+So if the user sets his/hers pace at 5:30min/km, the sound will play if the users average pace is around 5:25min/km. 
+The closer the user is to the pace set, the louder /or faster the sound will play.  
+
 This is an application that is going to be built for smartphones (IOS & Android).
 
-
- har alltid tyckt de är roligt att gå ut och jogga men när man joggar långa rundor är det
-
-svårt att hålla ett visst tempo och det är väldigt lätt att man tappar tempot emot slutet av
-
-joggingrundan.
-
-Så jag började tänka på att göra en applikation som låter dess användare trycka in ett
-
-snitttempo de ska hålla, t.ex. 5:30m/km, om användarens snitttempo är i närheten av de
-
-tempo de hade valt så ska applikationen göra något hetsigt ljud i snabbare och snabbare
-
-takt desto närmre användaren närmar sig tempot de valt. Så börjar användaren att jogga i
-
-5:10m/km så kommer det inget ljud, men är snitttempot efter ett tag 5:27m/km så
-
-användaren veta att han är nära sitt tempo han hade satt ut.
 
 Användar­ och målgrupper
 
