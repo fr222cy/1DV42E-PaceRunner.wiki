@@ -51,27 +51,16 @@ _**Written 2016/04/03**_
 
 ### Development & Documentation
 
-I have not developed for IOS or any smartphone OS before so I can bet that will take up some time setteling in. 
+I have not developed for IOS or any smartphone OS before, so I can bet it will take some time settling in.
+
+* SCRUMish (Iteration per week)
+
+Some examples what will be a part of my documentation. 
+* Risks
+* Requirements
+* Testing 
+* Test reports
+
+Will have continuously contact/meetings with Kim Nilsson (kn222gp) since he is also developing for smartphone during this project, so we can share our experiences and maybe reach a better final product in the end. 
 
 
-Jag hade tänkt att jobba enligt SCRUM med iterationer per vecka, varje vecka så görs all
-
-nödvändig dokumentation kontinuerligt, med en ny iterationsplan veckan.
-
-Detta är några exempel på vad som kommer ingå i dokumentationen
-
-● Risklista
-
-● Kravspecifikation
-
-● Testspecifikation
-
-● Testrapporter
-
-Jag kommer även ha diskussioner om projektet med Kristoffer Svensson (ks222rt) och Kim
-
-Nilsson (kn222gp) eftersom att de kommer att utveckla applikationer för smartphones under
-
-projektet, på så sätt kan vi hjälpa varandra att undvika misstag och tillsammans sträva för att
-
-utveckla bättre och stabilare applikationer.
