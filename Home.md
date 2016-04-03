@@ -1,4 +1,4 @@
-# Pacerunner
+# Pace runner
 
 
 #### [Iterations](https://github.com/fr222cy/1DV42E-PaceRunner/wiki/Iterations)
