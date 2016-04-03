@@ -18,7 +18,7 @@ All ages, People who exercise.
 
 ### Market
 
-Runkeeper is the most successfull exerciseapplication for smartphones at the moment. 
+Runkeeper is the most successfull exercise application for smartphones at the moment. 
 
 I've tried a few of the biggest application in that area and i can't find any feature that is the same as my main feature.
 Runkeeper verkar vara störst inom motioneringsapplikationer för smartphones.
