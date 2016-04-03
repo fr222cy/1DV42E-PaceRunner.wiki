@@ -39,17 +39,15 @@ Runkeeper verkar vara störst inom motioneringsapplikationer för smartphones.
 * The user should be notified in a indicative way when when he/she is closing to the set minimum average pace.
 * The user should be able to see the route for the session in realtime via a map.
 * The user should be able to see statistics during and after the session.  
-* The user should be able to choose between different sounds and notifications.
-_**This is just the first features, this will be changed.**_
+* The user should be able to choose between different sounds and notifications.  
+_**This is just the first features, this will be changed.**_  
 _**Written 2016/04/03**_
 
-Teknik
+### Technology
 
-Operativsystem för applikationen: IOS
-
-Språk: Swift
-
-Utvecklingsmiljö: Atom (tills vidare)
+* OS: IOS
+* Langauge: Swift
+* IDE: Xcode
 
 Utvecklingsprocess & Dokumentation
 
