@@ -23,25 +23,25 @@ Runkeeper is the most successfull exerciseapplication for smartphones at the mom
 I've tried a few of the biggest application in that area and i can't find any feature that is the same as my main feature.
 Runkeeper verkar vara störst inom motioneringsapplikationer för smartphones.
 
-Förarbete
 
-Få igång utvecklingsmiljöer (se Teknik)
+### Prep Work
 
-Test­plattform (Iphone 6)
+* OSX, Im currently on Windows and Ubuntu, might need to do a triple boot solution.
 
-Baskrav/Egenskaper/Features
+* Setup Swift(Language) and Xcode IDE.
 
-Användaren ska kunna välja ett lägsta snitttempo som ska hållas under sessionen.
+* Testplatform Iphone 6 (IOS 9.3.1)
 
-Användaren ska kunna på ett vägledande sätt bli notifierad via ljud om han/hon börjar närma
+### Requirements/Features
 
-sig det utsatta snitttempot.
 
-Användaren ska kunna se sin rutt för sessionen i real­tid via karta.
-
-Användaren ska kunna se statistik för sin session.
-
-Användaren ska kunna välja mellan olika ljud som notifikation
+* The user should choose a minimum average pace during the exercise session. 
+* The user should be notified in a indicative way when when he/she is closing to the set minimum average pace.
+* The user should be able to see the route for the session in realtime via a map.
+* The user should be able to see statistics during and after the session.  
+* The user should be able to choose between different sounds and notifications.
+_**This is just the first features, this will be changed.**_
+_**Written 2016/04/03**_
 
 Teknik
 
