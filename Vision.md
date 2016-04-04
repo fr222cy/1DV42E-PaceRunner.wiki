@@ -57,7 +57,7 @@ _**Written 2016/04/03**_
 
 ### Development & Documentation
 
-I have not developed for IOS or any smartphone OS before, so I can bet it will take some time settling in.
+I have not developed for Android or any smartphone OS before, so I can bet it will take some time settling in.
 
 * SCRUMish (Iteration per week)
 
