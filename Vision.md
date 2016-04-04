@@ -26,11 +26,14 @@ Runkeeper verkar vara störst inom motioneringsapplikationer för smartphones.
 
 ### Prep Work
 
-* OSX, Im currently on Windows and Ubuntu, might need to do a triple boot solution.
+* <strike>OSX, Im currently on Windows and Ubuntu, might need to do a triple boot solution.</strike>
 
-* Setup Swift(Language) and Xcode IDE.
+* <strike>Setup Swift(Language) and Xcode IDE.</strike>
 
-* Testplatform Iphone 6 (IOS 9.3.1)
+* <strike>Testplatform Iphone 6 (IOS 9.3.1)</strike>
+
+Setup Android studio and learn the basics in Java.  
+Testplatform: Samsung Galaxy SIII
 
 ### Requirements/Features
 
@@ -45,9 +48,12 @@ _**Written 2016/04/03**_
 
 ### Technology
 
-* OS: IOS
-* Langauge: Swift
-* IDE: Xcode
+* <strike>OS: IOS</strike>
+* <strike>Language: Swift</strike>
+* <strike>IDE: Xcode</strike>
+* OS: Android
+* Language: Java
+* IDE: Android Studio
 
 ### Development & Documentation
 
