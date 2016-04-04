@@ -67,6 +67,6 @@ Some examples what will be a part of my documentation.
 * Testing 
 * Test reports
 
-Will have continuously contact/meetings with Kim Nilsson (kn222gp) since he is also developing for smartphone during this project, so we can share our experiences and maybe reach a better final product in the end. 
+Will have continuously contact/meetings with Kim Nilsson (kn222gp) since he is also developing with Java during this project, so we can share our experiences and maybe reach a better final product in the end. 
 
 
